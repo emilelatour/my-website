@@ -1,0 +1,25 @@
+---
+title: "Emile Latour"
+# subtitle: "Biostatistician"
+image: ./images/asgaard-pass.jpeg
+image-alt: "Photo of Mt. Adams, 2025"
+about: # https://quarto.org/docs/websites/website-about.html
+  template: trestles   # jolla, trestles, solana, marquee, or broadside
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/emilelatour
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://linkedin.com
+---
+
+I'm a senior biostatistician at the OHSU Knight Cancer Institute Biostatistics Shared Resource. I work alongside investigators on the full arc of a study — design, analysis plans, and reporting — with a focus on early-phase trials and dermatology research. My statistical interests cluster around missing data and multiple imputation, agreement statistics, and the evaluation of diagnostic testing and screening. I came to biostatistics after more than a decade as an actuary, and I've carried a love of careful, reproducible analysis with me ever since. These days that means R, Quarto, and a steady commitment to open science. Outside work, [a line about the Pacific Northwest / your interests].
+
+## Education
+
+Oregon Health & Science University \| Portland, OR \| Sept 20XX - June 20XX
+
+## Experience
+
+OHSU Knight Cancer Institute, Biostatistics Shared Resource \| Senior Biostatistician \| May 2016 - present

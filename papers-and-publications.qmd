@@ -1,0 +1,11 @@
+---
+title: "Papers and publications"
+bibliography: "/Users/latour/Library/CloudStorage/Dropbox/personal/bio+resume/latour-cv/Untitled/papers-and-publication.bib"
+csl: publications-by-date.csl
+nocite: |
+  @*
+---
+
+
+::: {#refs}
+:::

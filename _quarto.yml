@@ -1,0 +1,26 @@
+project:
+  type: website
+
+website:
+  title: "Emile Latour"
+  search: false
+  open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
+  page-footer: "Made with ❤️ and Quarto"
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Papers and publications
+        href: papers-and-publications.qmd
+    tools: 
+      - icon: github
+        text: Github
+        href: https://github.com/emilelatour
+
+format:
+  html:
+    theme: [styles.scss, brand]
+    axe:
+      output: document
